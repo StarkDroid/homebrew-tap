@@ -9,25 +9,25 @@ class Bento < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/StarkDroid/Bento-Terminal/releases/download/v0.11.0/bento_darwin_arm64"
-      sha256 "b1106d4bdfe1db6e216e50c3371935bcfe244365eecd9cd50a1cbcc155e41ac9"
+      url "https://github.com/StarkDroid/Bento-Terminal/releases/download/v0.12.0/bento_darwin_arm64"
+      sha256 "2ef84b4f7cc76190cd4fc5d0b9c5e641e09c778e17ee1ca392cb4d127eaebca8"
     end
 
     on_intel do
-      url "https://github.com/StarkDroid/Bento-Terminal/releases/download/v0.11.0/bento_darwin_amd64"
-      sha256 "47bbd0e01557d81d61b385cc10df9dbf3162fb8c93058c5b487a914dbc91c47c"
+      url "https://github.com/StarkDroid/Bento-Terminal/releases/download/v0.12.0/bento_darwin_amd64"
+      sha256 "2d735930df619d6bf0a704f834b5ef9749b04c796aa71291d2886c9ac853498a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/StarkDroid/Bento-Terminal/releases/download/v0.11.0/bento_linux_arm64"
-      sha256 "b01da8a102577ce99b3d31d37b43713a6b2bf56ca235aaa45df09f851fe21493"
+      url "https://github.com/StarkDroid/Bento-Terminal/releases/download/v0.12.0/bento_linux_arm64"
+      sha256 "8c7eb32b20c64979f7aa0567582c1ed2658b4309ba4de7eb730cbe07034406b6"
     end
 
     on_intel do
-      url "https://github.com/StarkDroid/Bento-Terminal/releases/download/v0.11.0/bento_linux_amd64"
-      sha256 "9127a1e20de5591cc3b2d4e6c9dde6b7db496f8f1a3456d3a7452b500774a801"
+      url "https://github.com/StarkDroid/Bento-Terminal/releases/download/v0.12.0/bento_linux_amd64"
+      sha256 "ec1f99a857c208800a352013548dc11620a0a36236d4d8d447c2729452842fa3"
     end
   end
 
